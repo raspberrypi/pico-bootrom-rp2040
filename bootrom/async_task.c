@@ -48,7 +48,7 @@ static const struct flash_funcs {
 const struct flash_funcs *flash_funcs;
 
 static uint32_t _do_flash_enter_cmd_xip() {
-    usb_warn("flash ennter cmd XIP\n");
+    usb_warn("flash enter cmd XIP\n");
     flash_enter_cmd_xip();
     return 0;
 }
